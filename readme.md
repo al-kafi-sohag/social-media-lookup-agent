@@ -2,7 +2,7 @@
 
 A Flask-based Social Media Lookup agent that uses the Groq API and RapidAPI to fetch and display social media profiles based on user input. The bot processes instructions from the frontend, scrapes social media data, and returns results in a structured JSON format. Includes server-side session management and a responsive frontend interface.
 
-![Demo](./demo.mp4)
+https://github.com/user-attachments/assets/ba3b881c-92f4-42b6-a5e7-7fdf42420148
 
 ## Features
 
